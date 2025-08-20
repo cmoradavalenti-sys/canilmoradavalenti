@@ -1,0 +1,349 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, rgba(0,0,0,0.7), rgba(0,0,0,0.5)), url('bg_puppies_v1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: #ffffff;
+    position: relative;
+}
+}
+
+.background-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(0,0,0,0.6), rgba(0,0,0,0.4));
+    z-index: -1;
+}
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Header Styles */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo-container {
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #D4AF37;
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.main-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    line-height: 1.2;
+}
+
+.subtitle {
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.5;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.highlight {
+    color: #D4AF37;
+    font-weight: 600;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+}
+
+/* Breeds Section */
+.breeds-section {
+    text-align: center;
+    margin-bottom: 30px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.breeds-text {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #D4AF37;
+}
+
+.breeds-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.breed-item {
+    font-size: 16px;
+    font-weight: 400;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.breed-item:last-child {
+    border-bottom: none;
+}
+
+/* Main CTA Button */
+.main-cta-container {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.main-cta-button {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    color: white;
+    text-decoration: none;
+    padding: 20px 30px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 18px;
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    max-width: 300px;
+}
+
+.main-cta-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.5s;
+}
+
+.main-cta-button:hover::before {
+    left: 100%;
+}
+
+.main-cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(37, 211, 102, 0.6);
+    border-color: #D4AF37;
+}
+
+.main-cta-button i {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.main-cta-button small {
+    font-size: 14px;
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+/* Secondary Buttons */
+.secondary-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.secondary-btn {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.secondary-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+    transition: left 0.5s;
+}
+
+.secondary-btn:hover::before {
+    left: 100%;
+}
+
+.secondary-btn:hover {
+    transform: translateY(-2px);
+    border-color: #D4AF37;
+    background: rgba(212, 175, 55, 0.2);
+}
+
+.secondary-btn i {
+    font-size: 20px;
+    margin-right: 15px;
+    width: 25px;
+    text-align: center;
+}
+
+.instagram:hover {
+    box-shadow: 0 8px 25px rgba(225, 48, 108, 0.3);
+}
+
+.facebook:hover {
+    box-shadow: 0 8px 25px rgba(24, 119, 242, 0.3);
+}
+
+.website:hover {
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.3);
+}
+
+.location:hover {
+    box-shadow: 0 8px 25px rgba(234, 67, 53, 0.3);
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin-top: 20px;
+}
+
+.footer p {
+    font-size: 16px;
+    font-weight: 600;
+    color: #D4AF37;
+    margin-bottom: 5px;
+}
+
+.footer-subtitle {
+    font-size: 14px !important;
+    font-weight: 300 !important;
+    color: rgba(255,255,255,0.8) !important;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .container {
+        padding: 15px;
+    }
+    
+    .main-title {
+        font-size: 24px;
+    }
+    
+    .subtitle {
+        font-size: 14px;
+    }
+    
+    .logo {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .main-cta-button {
+        font-size: 16px;
+        padding: 18px 25px;
+    }
+    
+    .secondary-btn {
+        font-size: 14px;
+        padding: 12px 15px;
+    }
+    
+    .breeds-section {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 360px) {
+    .main-title {
+        font-size: 22px;
+    }
+    
+    .subtitle {
+        font-size: 13px;
+    }
+    
+    .breeds-text {
+        font-size: 16px;
+    }
+    
+    .breed-item {
+        font-size: 14px;
+    }
+}
+
+/* Animation for page load */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.header, .breeds-section, .main-cta-container, .secondary-buttons, .footer {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.breeds-section {
+    animation-delay: 0.1s;
+}
+
+.main-cta-container {
+    animation-delay: 0.2s;
+}
+
+.secondary-buttons {
+    animation-delay: 0.3s;
+}
+
+.footer {
+    animation-delay: 0.4s;
+}
+
