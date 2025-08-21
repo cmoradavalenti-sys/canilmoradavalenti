@@ -6,16 +6,19 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    background: linear-gradient(135deg, rgba(0,0,0,0.7), rgba(0,0,0,0.5)), url('bg_puppies_v1.jpg');
+    background: linear-gradient(135deg, rgba(0,0,0,0.7), rgba(0,0,0,0.5)), url('bg_puppies_v1.jpg') no-repeat center center fixed;
     background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
     min-height: 100vh;
     color: #ffffff;
     position: relative;
 }
-}
 
+@media (max-width: 768px) {
+    body {
+        background-size: contain;
+        background-position: top center;
+    }
+}
 .background-overlay {
     position: fixed;
     top: 0;
